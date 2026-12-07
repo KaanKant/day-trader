@@ -1,13 +1,13 @@
 # Paribu sanal işlem
 
-Son güncelleme: 2026-12-06 07:24 UTC (kapanmış günlük mum: 2026-12-05). Başlangıç: 2026-11-02.
+Son güncelleme: 2026-12-07 07:58 UTC (kapanmış günlük mum: 2026-12-06). Başlangıç: 2026-11-02.
 **Sanal hesap. Gerçek emir verilmez.** Ücret %0.28 + kayma %0.05 her işlemde düşülür.
 
 | Kural | Değer (USDT) | Başlangıçtan | Coinde olan pay | Bugünkü işlem |
 |---|---|---|---|---|
 | sma50_btc_vol | 200.00 | +0.0% | %0 | 0 |
 | donchian_vol | 200.00 | +0.0% | %0 | 0 |
-| al_tut | 127.60 | -36.2% | %100 | 0 |
+| al_tut | 135.23 | -32.4% | %100 | 0 |
 
 ### Vadeli (sanal, long + short)
 
@@ -15,11 +15,7 @@ Kaldıraç 1x, komisyon %0.05 + kayma %0.05, funding günlük %0.03 varsayımı 
 
 | Hesap | Başlangıç | Değer (USDT) | Başlangıçtan | Long | Short | Tasfiye | Bugünkü işlem |
 |---|---|---|---|---|---|---|---|
-| sma50_btc_vol_1x | 2026-11-05 | 269.23 | +34.6% | - | BTC, ETH, SOL, XRP, DOGE, ADA, AVAX, LINK, TRX | - | 1 |
-
-| Hesap | Coin | İşlem | Fiyat | Büyüklük (USDT) | Ücret | Binance vadeli emri (canlıda gidecek) |
-|---|---|---|---|---|---|---|
-| sma50_btc_vol_1x | XRP | short | 0.7418 | 10.69 | 0.01 | `{"symbol":"XRPUSDT","side":"SELL","type":"MARKET","quantity":"14.406182","reduceOnly":false}` |
+| sma50_btc_vol_1x | 2026-11-05 | 259.86 | +29.9% | - | BTC, ETH, SOL, XRP, DOGE, ADA, AVAX, LINK, TRX | - | 0 |
 
 ## Bugünkü işlemler
 
@@ -37,6 +33,7 @@ Bugün işlem yok.
 
 | Gün | sma50_btc_vol | donchian_vol | al_tut |
 |---|---|---|---|
+| 2026-12-06 | 200 | 200 | 135 |
 | 2026-12-05 | 200 | 200 | 128 |
 | 2026-12-04 | 200 | 200 | 129 |
 | 2026-12-03 | 200 | 200 | 149 |
@@ -66,6 +63,5 @@ Bugün işlem yok.
 | 2026-11-08 | 200 | 200 | 186 |
 | 2026-11-07 | 200 | 200 | 193 |
 | 2026-11-06 | 200 | 200 | 194 |
-| 2026-11-05 | 200 | 200 | 194 |
 
 Kurallar: `sma50_btc_vol` = coin 50 günlük ortalamanın, BTC de kendi ortalamasının üstündeyse al; pay oynaklığa göre küçülür. `donchian_vol` = 20 günün zirvesini kırınca al, 10 günün dibini kırınca sat; pay oynaklığa göre. `al_tut` = karşılaştırma için baştan sona elde tut. Ayrıntı: PORTFOY-RAPORU.md.
