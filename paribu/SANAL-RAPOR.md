@@ -1,13 +1,13 @@
 # Paribu sanal işlem
 
-Son güncelleme: 2026-12-17 05:43 UTC (kapanmış günlük mum: 2026-12-16). Başlangıç: 2026-11-02.
+Son güncelleme: 2026-12-18 05:11 UTC (kapanmış günlük mum: 2026-12-17). Başlangıç: 2026-11-02.
 **Sanal hesap. Gerçek emir verilmez.** Ücret %0.28 + kayma %0.05 her işlemde düşülür.
 
 | Kural | Değer (USDT) | Başlangıçtan | Coinde olan pay | Bugünkü işlem |
 |---|---|---|---|---|
 | sma50_btc_vol | 200.00 | +0.0% | %0 | 0 |
 | donchian_vol | 200.00 | +0.0% | %0 | 0 |
-| al_tut | 129.60 | -35.2% | %100 | 0 |
+| al_tut | 131.59 | -34.2% | %100 | 0 |
 
 ### Vadeli (sanal, long + short)
 
@@ -15,7 +15,7 @@ Kaldıraç 1x, komisyon %0.05 + kayma %0.05, funding günlük %0.03 varsayımı 
 
 | Hesap | Başlangıç | Değer (USDT) | Başlangıçtan | Long | Short | Tasfiye | Bugünkü işlem |
 |---|---|---|---|---|---|---|---|
-| sma50_btc_vol_1x | 2026-11-05 | 267.35 | +33.7% | - | BTC, ETH, SOL, XRP, DOGE, ADA, AVAX, LINK, TRX | - | 0 |
+| sma50_btc_vol_1x | 2026-11-05 | 265.28 | +32.6% | - | BTC, ETH, SOL, XRP, DOGE, ADA, AVAX, LINK, TRX | - | 0 |
 
 ## Bugünkü işlemler
 
@@ -33,6 +33,7 @@ Bugün işlem yok.
 
 | Gün | sma50_btc_vol | donchian_vol | al_tut |
 |---|---|---|---|
+| 2026-12-17 | 200 | 200 | 132 |
 | 2026-12-16 | 200 | 200 | 130 |
 | 2026-12-15 | 200 | 200 | 128 |
 | 2026-12-14 | 200 | 200 | 130 |
@@ -62,6 +63,5 @@ Bugün işlem yok.
 | 2026-11-19 | 200 | 200 | 161 |
 | 2026-11-18 | 200 | 200 | 165 |
 | 2026-11-17 | 200 | 200 | 166 |
-| 2026-11-16 | 200 | 200 | 164 |
 
 Kurallar: `sma50_btc_vol` = coin 50 günlük ortalamanın, BTC de kendi ortalamasının üstündeyse al; pay oynaklığa göre küçülür. `donchian_vol` = 20 günün zirvesini kırınca al, 10 günün dibini kırınca sat; pay oynaklığa göre. `al_tut` = karşılaştırma için baştan sona elde tut. Ayrıntı: PORTFOY-RAPORU.md.
